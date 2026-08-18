@@ -1,69 +1,193 @@
 <% if (theme.curtain && theme.curtain.enable) { %>
 <%- partial('_partials/curtain') %>
 <% } %>
-<% var defaultCover = url_for('/img/default-cover.svg'); %>
-<% var authorAvatar = url_for((theme.author && theme.author.avatar) ? theme.author.avatar : '/img/avatar.svg'); %>
-<% var authorName = (theme.author && theme.author.name) ? theme.author.name : (config.author || ''); %>
 <link rel="stylesheet" href="<%- url_for('/css/home.css') %>">
 
-<div class="home">
-  <div class="list">
-    <%/* ---- Pinned posts first ---- */%>
-    <% site.posts.each(function(post) { %>
-      <% if (post.pin) { %>
-        <a href="<%- url_for(post.path) %>" class="card pin">
-          <div class="card-cover">
-            <img
-              class="headimg"
-              src="<%- url_for(post.headimg || '/img/default-cover.svg') %>"
-              alt="<%= post.title || '' %>"
-              onerror="this.onerror=null;this.src='<%- defaultCover %>'"
-            >
-            <% if (post.views) { %><span class="card-views">👁 <%= post.views %></span><% } %>
-          </div>
-          <div class="post">
-            <h2 class="title">【置顶】<%= post.title || '' %></h2>
-            <p class="excerpt">
-              <%- strip_html(
-                post.excerpt
-                || post.description
-                || truncate(strip_html(post.content || ''), {length: 80})
-                || ''
-              ) %>
-            </p>
-          </div>
-        </a>
-      <% } %>
-    <% }) %>
-
-    <%/* ---- Regular posts ---- */%>
-    <% page.posts.each(function(post) { %>
-      <% if (!post.pin) { %>
-        <a href="<%- url_for(post.path) %>" class="card">
-          <div class="card-cover">
-            <img
-              class="headimg"
-              src="<%- url_for(post.headimg || '/img/default-cover.svg') %>"
-              alt="<%= post.title || '' %>"
-              onerror="this.onerror=null;this.src='<%- defaultCover %>'"
-            >
-            <% if (post.views) { %><span class="card-views">👁 <%= post.views %></span><% } %>
-          </div>
-          <div class="post">
-            <h2 class="title"><%= post.title || '' %></h2>
-            <p class="excerpt">
-              <%- strip_html(
-                post.excerpt
-                || post.description
-                || truncate(strip_html(post.content || ''), {length: 80})
-                || ''
-              ) %>
-            </p>
-          </div>
-        </a>
-      <% } %>
-    <% }) %>
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-float">
+    <div class="float-element">🎓 Researcher</div>
+    <div class="float-element">📊 Data Analyst</div>
+    <div class="float-element">💡 Problem Solver</div>
+    <div class="float-element">🌍 Global Perspective</div>
   </div>
-</div>
+  
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Open to Opportunities
+    </div>
+    
+    <h1>ZHEYAN ZHAO</h1>
+    
+    <p class="subtitle">
+      Agricultural Economics Researcher · Data Analyst<br>
+      Yunnan Agricultural University & Lincoln University
+    </p>
+    
+    <div class="hero-buttons">
+      <a href="/about/" class="btn-primary">Learn More</a>
+      <a href="/resume/" class="btn-secondary">View Resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">About</span>
+      <h2 class="section-title">Who I Am</h2>
+      <p class="section-desc">Detail-oriented undergraduate with strong research potential and quantitative analysis skills.</p>
+    </div>
+    
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-card-icon">🎓</div>
+        <h3>Education</h3>
+        <p>BSc in Agricultural and Forestry Economics and Management (2023-2027)<br>GPA: 3.5/4.0</p>
+      </div>
+      
+      <div class="about-card">
+        <div class="about-card-icon">📊</div>
+        <h3>Data Analysis</h3>
+        <p>Proficient in SPSS, EViews, Python, and R for econometric analysis and research.</p>
+      </div>
+      
+      <div class="about-card">
+        <div class="about-card-icon">🌏</div>
+        <h3>International</h3>
+        <p>3+1 Dual-Degree Program with Lincoln University, New Zealand. Fluent in English.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Skills</span>
+      <h2 class="section-title">What I Can Do</h2>
+    </div>
+    
+    <div class="skills-container">
+      <div class="skill-group">
+        <h4>Research Tools</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">SPSS</span>
+          <span class="skill-tag">EViews</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">R</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Chinese (Native)</span>
+          <span class="skill-tag">English (Fluent)</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>Office Software</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">Microsoft Office</span>
+          <span class="skill-tag">WPS</span>
+        </div>
+      </div>
+      
+      <div class="skill-group">
+        <h4>AI Tools</h4>
+        <div class="skill-tags">
+          <span class="skill-tag">ChatGPT</span>
+          <span class="skill-tag">Gemini</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Research Interests -->
+<section class="section" id="research">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Research</span>
+      <h2 class="section-title">Interests</h2>
+      <p class="section-desc">Exploring sustainable solutions in agricultural economics and policy.</p>
+    </div>
+    
+    <div class="research-grid">
+      <div class="research-item">
+        <h4>Agricultural Economics</h4>
+        <p>Economic analysis of agricultural markets and policies</p>
+      </div>
+      <div class="research-item">
+        <h4>Sustainable Supply Chain</h4>
+        <p>Green logistics and sustainable practices</p>
+      </div>
+      <div class="research-item">
+        <h4>Green Economics</h4>
+        <p>Environmental sustainability and economic growth</p>
+      </div>
+      <div class="research-item">
+        <h4>Econometrics</h4>
+        <p>Statistical methods for economic data analysis</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Posts Section -->
+<section class="section" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Blog</span>
+      <h2 class="section-title">Latest Posts</h2>
+    </div>
+    
+    <div class="post-list">
+      <% page.posts.each(function(post) { %>
+        <a href="<%- url_for(post.path) %>" class="post-card">
+          <div class="post-card-cover">
+            <img src="<%- url_for(post.headimg || '/img/default-cover.svg') %>" alt="<%= post.title %>">
+          </div>
+          <div class="post-card-content">
+            <h3 class="post-card-title"><%= post.title %></h3>
+            <p class="post-card-excerpt"><%= strip_html(truncate(post.excerpt || post.content, 100)) %></p>
+            <div class="post-card-meta">
+              <time><%- date(post.date, 'YYYY-MM-DD') %></time>
+            </div>
+          </div>
+        </a>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-container">
+      <div class="contact-card">
+        <h3>Get In Touch</h3>
+        <p>Feel free to reach out for collaborations or questions.</p>
+        
+        <div class="contact-links">
+          <a href="mailto:zhaozy0618@outlook.com" class="contact-btn primary">
+            📧 Email
+          </a>
+          <a href="https://github.com/zhaozy0618" class="contact-btn" target="_blank">
+            🐙 GitHub
+          </a>
+          <a href="/resume/" class="contact-btn">
+            📄 Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <script src="<%- url_for('/js/waterfall.js') %>"></script>

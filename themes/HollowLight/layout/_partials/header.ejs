@@ -1,59 +1,52 @@
 <%
-  /* ---- Safe defaults for all theme variables ---- */
-  var author      = theme.author || {};
-  var authorName  = author.name || config.author || 'ZHEYAN ZHAO';
-  var authorAvatar = author.avatar || '/img/avatar.png';
-  var authorBio   = author.bio || '';
-
-  /* Menu items */
-  var menuItems   = theme.menu || {};
+  var author = theme.author || {};
+  var authorName = author.name || config.author || 'ZHEYAN ZHAO';
+  var menuItems = theme.menu || {};
   var currentPath = page.path || '';
-  var isHomePage  = is_home();
-
-  /* URL bar */
-  var siteUrl = config.url || '';
-  var urlFull = siteUrl.replace(/\/+$/, '') + '/';
-
-  /* Pre-hide header when curtain fills the viewport (avoids FOUC black bar) */
+  var isHomePage = is_home();
   var hasCurtain = (is_home() && theme.curtain && theme.curtain.enable);
 %>
-<header<%- hasCurtain ? ' class="header--curtain-hidden"' : '' %>>
-  <!-- Logo -->
-  <a href="<%- url_for('/') %>" class="logo">
-    <%- authorName %>
-  </a>
-
-  <!-- Navigation -->
-  <nav>
+<nav class="navbar<%- hasCurtain ? ' navbar--curtain' : '' %>">
+  <a href="<%- url_for('/') %>" class="navbar-brand"><%= authorName %></a>
+  
+  <div class="navbar-nav" id="navbarNav">
     <% for (var name in menuItems) { %>
       <%
         var menuPath = menuItems[name];
         var isActive = false;
-
         if (menuPath === '/' || menuPath === '') {
-          /* Home tab: active on index / home pages */
           isActive = isHomePage;
         } else {
-          /* Other tabs: normalize and compare paths */
           var menuNorm = url_for(menuPath).replace(/\/+$/, '');
-          var pageNorm = url_for(currentPath)
-            .replace(/index\.html$/, '')
-            .replace(/\/+$/, '');
-          isActive = (menuNorm === pageNorm) ||
-                     (pageNorm.indexOf(menuNorm) === 0 && menuNorm.length > 1);
+          var pageNorm = url_for(currentPath).replace(/index\.html$/, '').replace(/\/+$/, '');
+          isActive = (menuNorm === pageNorm) || (pageNorm.indexOf(menuNorm) === 0 && menuNorm.length > 1);
         }
       %>
-      <a href="<%- url_for(menuPath) %>" class="nav-link<%= isActive ? ' active' : '' %>"><%= name %></a>
+      <a href="<%- url_for(menuPath) %>" class="navbar-link<%= isActive ? ' active' : '' %>"><%= name %></a>
     <% } %>
-  </nav>
-
-  <!-- Search Button -->
-  <% if (theme.search && theme.search.enable) { %>
-  <button class="search-btn" id="hl-search-btn" title="搜索">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="11" cy="11" r="8"></circle>
-      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-    </svg>
+    <a href="/about/#contact" class="navbar-cta">Contact</a>
+  </div>
+  
+  <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
   </button>
-  <% } %>
-</header>
+</nav>
+
+<script>
+(function() {
+  var toggle = document.getElementById('navbarToggle');
+  var nav = document.getElementById('navbarNav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function() {
+      nav.classList.toggle('open');
+    });
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.navbar')) {
+        nav.classList.remove('open');
+      }
+    });
+  }
+})();
+</script>

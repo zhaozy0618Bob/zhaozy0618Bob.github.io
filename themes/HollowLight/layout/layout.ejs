@@ -9,7 +9,6 @@
   <% if (theme.favicon) { %>
   <link rel="icon" href="<%- url_for(theme.favicon) %>">
   <% } %>
-  <!-- Theme CSS -->
   <link rel="stylesheet" href="<%- url_for('/css/style.css') %>">
   <%- open_graph() %>
 </head>
@@ -23,7 +22,12 @@
     <%- body %>
   </main>
 
-  <!-- Window Popup (article iframe viewer) -->
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <%= new Date().getFullYear() %> <%= config.author %>. Built with Hexo & Apple Design.</p>
+  </footer>
+
+  <!-- Window Popup -->
   <div class="window" id="hl-window">
     <div class="window-content">
       <iframe class="window-frame" id="hl-window-frame"></iframe>
@@ -32,13 +36,10 @@
 
   <script>
   (function() {
-    'use strict';
-
-    /* ---- Window popup controls (globally callable) ---- */
     var _windowPrevUrl = null;
-
+    
     window.openWindow = function(url) {
-      var win   = document.getElementById('hl-window');
+      var win = document.getElementById('hl-window');
       var frame = document.getElementById('hl-window-frame');
       if (!win || !frame) return;
       _windowPrevUrl = window.location.href;
@@ -47,9 +48,9 @@
       history.pushState({ hollowWindow: true }, '', url);
       win.style.display = 'flex';
     };
-
+    
     window.closeWindow = function(fromPopstate) {
-      var win   = document.getElementById('hl-window');
+      var win = document.getElementById('hl-window');
       var frame = document.getElementById('hl-window-frame');
       if (!win) return;
       win.style.display = 'none';
@@ -59,30 +60,24 @@
       }
       _windowPrevUrl = null;
     };
-
-    /* Close window on Escape key */
+    
     document.addEventListener('keydown', function(e) {
       if (e.key === 'Escape') window.closeWindow();
     });
-
-    /* Close window when clicking backdrop */
+    
     var winEl = document.getElementById('hl-window');
     if (winEl) {
       winEl.addEventListener('click', function(e) {
         if (e.target === winEl) window.closeWindow();
       });
     }
-
-    /* Close window on browser back */
+    
     window.addEventListener('popstate', function() {
       var win = document.getElementById('hl-window');
       if (win && win.style.display !== 'none') closeWindow(true);
     });
   })();
   </script>
-
-  <%- partial('_partials/search') %>
-  <script src="<%- url_for('/js/code-copy.js') %>"></script>
 
 </body>
 </html>
