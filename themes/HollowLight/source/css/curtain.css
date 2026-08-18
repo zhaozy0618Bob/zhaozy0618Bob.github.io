@@ -1,6 +1,6 @@
 /* ==========================================================
-   LiquidGlass — Hero Curtain (Apple Style)
-   Minimalist, clean, with soft gradient
+   LiquidGlass — Hero Curtain (Pure White)
+   Minimalist, clean, white gradient
    ========================================================== */
 
 /* ---- Curtain Container ---- */
@@ -11,7 +11,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #f5f5f7 0%, #e8e8ed 100%);
+  background: #ffffff;
 }
 
 .hl-curtain.curtain--hidden {
@@ -30,6 +30,7 @@
   background-size: cover;
   background-position: center;
   animation: curtain-zoom 20s ease-in-out infinite alternate;
+  opacity: 0.15;
 }
 
 .curtain-bg--video {
@@ -38,6 +39,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  opacity: 0.15;
 }
 
 /* ---- Overlay: subtle gradient ---- */
@@ -46,9 +48,9 @@
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(245, 245, 247, 0.2) 0%,
-    rgba(245, 245, 247, 0.4) 60%,
-    rgba(245, 245, 247, 0.8) 100%
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    #ffffff 100%
   );
 }
 
@@ -62,18 +64,18 @@
 
 /* ---- Title ---- */
 .curtain-title {
-  font-size: clamp(2.8rem, 7vw, 5.6rem);
+  font-size: clamp(2.6rem, 7vw, 5.2rem);
   font-weight: 700;
   color: #1d1d1f;
   letter-spacing: -0.03em;
-  margin: 0 0 16px;
+  margin: 0 0 12px;
   animation: curtain-fade-up 0.9s ease 0.2s both;
 }
 
 /* ---- Typewriter ---- */
 .curtain-tw {
-  font-size: clamp(1rem, 2.5vw, 1.3rem);
-  color: #86868b;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: #6e6e73;
   height: 2.2em;
   display: flex;
   align-items: center;
@@ -83,14 +85,14 @@
 }
 
 .curtain-tw-text {
-  color: #86868b;
+  color: #6e6e73;
 }
 
 .curtain-tw-cursor {
   display: inline-block;
   width: 2px;
   height: 1.2em;
-  background: #86868b;
+  background: #6e6e73;
   vertical-align: middle;
   border-radius: 1px;
   animation: curtain-cursor-blink 0.8s steps(1) infinite;
@@ -102,12 +104,12 @@
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  margin-top: 52px;
+  margin-top: 48px;
   background: none;
   border: none;
-  color: #86868b;
+  color: #6e6e73;
   cursor: pointer;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 500;
   letter-spacing: 0.02em;
   transition: color 0.2s;
@@ -125,13 +127,13 @@
 /* ---- Keyframes ---- */
 @keyframes curtain-zoom {
   from { transform: scale(1); }
-  to   { transform: scale(1.03); }
+  to   { transform: scale(1.02); }
 }
 
 @keyframes curtain-fade-up {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -146,17 +148,17 @@
 
 @keyframes curtain-arrow-bounce {
   0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(8px); }
+  50% { transform: translateY(6px); }
 }
 
 /* --- Hide header while curtain fills viewport --- */
 header.header--curtain-hidden {
   opacity: 0;
   pointer-events: none;
-  transform: translateY(-6px);
+  transform: translateY(-4px);
 }
 
 /* --- Account for fixed header when articles follow curtain --- */
 .hl-curtain ~ main {
-  padding-top: var(--lg-header-height, 76px);
+  padding-top: var(--lg-header-height, 68px);
 }

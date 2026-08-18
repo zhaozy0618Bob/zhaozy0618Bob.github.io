@@ -1,6 +1,5 @@
 /* ============================================
- * LiquidGlass — Window Mode Styles
- * Apple-inspired minimalist popup
+ * LiquidGlass — Window Mode Styles (Pure White)
  * ============================================ */
 
 /* ─── Hide site chrome in window mode ─── */
@@ -21,7 +20,7 @@ html.window-mode main {
 
 html.window-mode body {
   overflow: hidden;
-  background: var(--lg-bg, #f5f5f7);
+  background: #ffffff;
 }
 
 /* ─── Toggle layouts ─── */
@@ -42,13 +41,13 @@ html.window-mode .page-window {
 .post-window-header,
 .page-window-header {
   flex-shrink: 0;
-  min-height: 64px;
+  min-height: 60px;
   padding: 12px 24px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
 }
@@ -58,18 +57,18 @@ html.window-mode .page-window {
 .page-window-author {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   min-width: 0;
 }
 
 .post-window-avatar,
 .page-window-avatar {
-  width: 40px;
-  height: 40px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid rgba(0, 0, 0, 0.08);
-  background: #e8e8ed;
+  border: 1.5px solid rgba(0, 0, 0, 0.08);
+  background: #f5f5f7;
   flex-shrink: 0;
 }
 
@@ -83,9 +82,9 @@ html.window-mode .page-window {
 
 .post-window-author-name,
 .page-window-author-name {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
-  color: var(--lg-text, #1d1d1f);
+  color: #1d1d1f;
   line-height: 1.2;
   white-space: nowrap;
   overflow: hidden;
@@ -104,15 +103,17 @@ html.window-mode .page-window {
   display: flex;
   align-items: center;
   justify-content: center;
+  color: #6e6e73;
 }
 
 .pw-close:hover {
   background: rgba(0, 0, 0, 0.04);
+  color: #1d1d1f;
 }
 
 .pw-close svg {
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   display: block;
 }
 
@@ -122,15 +123,15 @@ html.window-mode .page-window {
   flex: 1;
   display: flex;
   overflow: hidden;
-  background: var(--lg-bg, #f5f5f7);
+  background: #ffffff;
 }
 
 /* ─── Cover panel (left) ─── */
 .post-window-cover-panel,
 .page-window-cover-panel {
-  width: 320px;
+  width: 280px;
   flex-shrink: 0;
-  padding: 24px 16px 24px 24px;
+  padding: 20px 16px 20px 24px;
   display: flex;
   align-items: center;
 }
@@ -138,10 +139,10 @@ html.window-mode .page-window {
 .post-window-cover-card,
 .page-window-cover-card {
   width: 100%;
-  border-radius: 16px;
+  border-radius: 12px;
   overflow: hidden;
-  background: #e8e8ed;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  background: #f5f5f7;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
   display: flex;
 }
 
@@ -159,17 +160,17 @@ html.window-mode .page-window {
 .page-window-main {
   flex: 1;
   min-width: 0;
-  padding: 32px 40px 48px 24px;
+  padding: 28px 32px 40px 20px;
   overflow-y: auto;
 }
 
 /* Title */
 .post-window-title,
 .page-window-title {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
-  color: var(--lg-text, #1d1d1f);
-  margin: 0 0 24px;
+  color: #1d1d1f;
+  margin: 0 0 20px;
   line-height: 1.3;
   letter-spacing: -0.02em;
 }
@@ -177,9 +178,9 @@ html.window-mode .page-window {
 /* Content */
 .post-window-content .markdown-content,
 .page-window-content .markdown-content {
-  font-size: 16px;
-  line-height: 1.75;
-  color: var(--lg-text-secondary, #6e6e73);
+  font-size: 15px;
+  line-height: 1.7;
+  color: #6e6e73;
 }
 
 /* ─── Responsive ─── */
@@ -203,31 +204,31 @@ html.window-mode .page-window {
 
   .post-window-cover-card img,
   .page-window-cover-card img {
-    max-height: 200px;
+    max-height: 180px;
   }
 
   .post-window-main,
   .page-window-main {
-    padding: 20px 16px 40px;
+    padding: 20px 16px 36px;
     overflow: visible;
   }
 
   .post-window-title,
   .page-window-title {
-    font-size: 20px;
+    font-size: 18px;
     margin-bottom: 16px;
   }
 
   .post-window-header,
   .page-window-header {
-    min-height: 56px;
+    min-height: 52px;
     padding: 10px 16px;
   }
 
   .post-window-avatar,
   .page-window-avatar {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
   }
 
   .post-window-author-name,
