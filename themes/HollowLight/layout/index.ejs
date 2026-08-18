@@ -6,7 +6,7 @@
 <% var authorName = (theme.author && theme.author.name) ? theme.author.name : (config.author || ''); %>
 <link rel="stylesheet" href="<%- url_for('/css/home.css') %>">
 
-<main class="home">
+<div class="home">
   <div class="list">
     <%/* ---- Pinned posts first ---- */%>
     <% site.posts.each(function(post) { %>
@@ -64,6 +64,6 @@
       <% } %>
     <% }) %>
   </div>
-</main>
+</div>
 
 <script src="<%- url_for('/js/waterfall.js') %>"></script>
