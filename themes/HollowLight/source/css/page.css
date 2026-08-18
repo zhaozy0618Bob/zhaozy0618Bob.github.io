@@ -47,7 +47,7 @@
   letter-spacing: -0.03em;
 }
 
-/* ---- No-cover header ---- */
+/* No-cover header */
 .page-header-plain {
   padding: 72px 40px 40px;
   text-align: center;
@@ -69,7 +69,7 @@
   letter-spacing: -0.02em;
 }
 
-/* ---- Page Body (content card) ---- */
+/* Page Body */
 .page-body {
   max-width: 780px;
   margin: -48px auto 72px;
@@ -86,12 +86,12 @@
   margin-top: 0;
 }
 
-/* Window layout (hidden by default) */
+/* Window layout (hidden) */
 .page-window {
   display: none;
 }
 
-/* ---- Responsive ---- */
+/* Responsive */
 @media (max-width: 768px) {
   .page-hero {
     height: 260px;
