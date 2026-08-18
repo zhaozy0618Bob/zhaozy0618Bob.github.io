@@ -164,6 +164,42 @@ header nav a.active {
   background: rgba(0, 0, 0, 0.06);
 }
 
+header nav a.nav-link {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--lg-text-secondary);
+  border-radius: var(--lg-radius-sm);
+  transition: all 0.2s var(--lg-ease);
+}
+
+header nav a.nav-link:hover {
+  color: var(--lg-text);
+  background: rgba(0, 0, 0, 0.04);
+}
+
+header nav a.nav-link.active {
+  color: var(--lg-text);
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Search button */
+.search-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--lg-text-secondary);
+  transition: all 0.2s var(--lg-ease);
+}
+
+.search-btn:hover {
+  color: var(--lg-text);
+  background: rgba(0, 0, 0, 0.04);
+}
+
 
 /* ---- Main Content ---- */
 main {
