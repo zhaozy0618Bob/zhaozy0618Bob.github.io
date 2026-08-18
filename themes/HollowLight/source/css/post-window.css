@@ -1,10 +1,9 @@
 /* ============================================
- * HollowLight — Post / Page Window Mode
- * Activated when loaded inside iframe popup
- * (html.window-mode class set by inline JS)
+ * LiquidGlass — Window Mode Styles
+ * Apple-inspired minimalist popup
  * ============================================ */
 
-/* ─── Hide site chrome ─── */
+/* ─── Hide site chrome in window mode ─── */
 html.window-mode header,
 html.window-mode footer,
 html.window-mode .bg,
@@ -22,7 +21,7 @@ html.window-mode main {
 
 html.window-mode body {
   overflow: hidden;
-  background: var(--hl-black, #000);
+  background: var(--lg-bg, #f5f5f7);
 }
 
 /* ─── Toggle layouts ─── */
@@ -43,13 +42,15 @@ html.window-mode .page-window {
 .post-window-header,
 .page-window-header {
   flex-shrink: 0;
-  min-height: 72px;
-  padding: 10px 20px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  min-height: 64px;
+  padding: 12px 24px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #111;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
 }
 
 /* Author section */
@@ -63,12 +64,12 @@ html.window-mode .page-window {
 
 .post-window-avatar,
 .page-window-avatar {
-  width: 52px;
-  height: 52px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid rgba(251, 254, 0, 0.4);
-  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(0, 0, 0, 0.08);
+  background: #e8e8ed;
   flex-shrink: 0;
 }
 
@@ -76,15 +77,15 @@ html.window-mode .page-window {
 .page-window-author-info {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
   min-width: 0;
 }
 
 .post-window-author-name,
 .page-window-author-name {
-  font-size: 18px;
-  font-weight: bold;
-  color: var(--hl-text, #fff);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--lg-text, #1d1d1f);
   line-height: 1.2;
   white-space: nowrap;
   overflow: hidden;
@@ -96,25 +97,23 @@ html.window-mode .page-window {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 0;
-  flex-shrink: 0;
+  padding: 8px;
   margin-left: 12px;
-  transition: transform 0.2s ease;
-  line-height: 0;
+  border-radius: 50%;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .pw-close:hover {
-  transform: scale(1.1);
+  background: rgba(0, 0, 0, 0.04);
 }
 
 .pw-close svg {
-  width: 80px;
-  height: 52px;
+  width: 24px;
+  height: 24px;
   display: block;
-}
-
-.pw-close:hover svg path {
-  fill: var(--hl-accent, #fbfe00);
 }
 
 /* ─── Body (below header) ─── */
@@ -123,25 +122,26 @@ html.window-mode .page-window {
   flex: 1;
   display: flex;
   overflow: hidden;
+  background: var(--lg-bg, #f5f5f7);
 }
 
 /* ─── Cover panel (left) ─── */
 .post-window-cover-panel,
 .page-window-cover-panel {
-  width: 280px;
+  width: 320px;
   flex-shrink: 0;
-  padding: 20px 12px 20px 20px;
+  padding: 24px 16px 24px 24px;
   display: flex;
-  align-items: stretch;
-  }
+  align-items: center;
+}
 
 .post-window-cover-card,
 .page-window-cover-card {
   width: 100%;
   border-radius: 16px;
-  border: 3px solid rgba(255, 255, 255, 0.12);
   overflow: hidden;
-  background: #111;
+  background: #e8e8ed;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
   display: flex;
 }
 
@@ -159,7 +159,7 @@ html.window-mode .page-window {
 .page-window-main {
   flex: 1;
   min-width: 0;
-  padding: 24px 36px 48px 16px;
+  padding: 32px 40px 48px 24px;
   overflow-y: auto;
 }
 
@@ -167,11 +167,19 @@ html.window-mode .page-window {
 .post-window-title,
 .page-window-title {
   font-size: 24px;
-  font-weight: 800;
-  color: var(--hl-text, #fff);
-  margin: 0 0 20px;
+  font-weight: 700;
+  color: var(--lg-text, #1d1d1f);
+  margin: 0 0 24px;
   line-height: 1.3;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
+}
+
+/* Content */
+.post-window-content .markdown-content,
+.page-window-content .markdown-content {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--lg-text-secondary, #6e6e73);
 }
 
 /* ─── Responsive ─── */
@@ -190,7 +198,7 @@ html.window-mode .page-window {
   .post-window-cover-panel,
   .page-window-cover-panel {
     width: 100%;
-    padding: 12px 16px 0;
+    padding: 16px;
   }
 
   .post-window-cover-card img,
@@ -200,34 +208,30 @@ html.window-mode .page-window {
 
   .post-window-main,
   .page-window-main {
-    padding: 16px 16px 40px;
+    padding: 20px 16px 40px;
     overflow: visible;
   }
 
   .post-window-title,
   .page-window-title {
     font-size: 20px;
+    margin-bottom: 16px;
   }
 
   .post-window-header,
   .page-window-header {
-    min-height: 60px;
-    padding: 8px 16px;
+    min-height: 56px;
+    padding: 10px 16px;
   }
 
   .post-window-avatar,
   .page-window-avatar {
-    width: 42px;
-    height: 42px;
+    width: 36px;
+    height: 36px;
   }
 
   .post-window-author-name,
   .page-window-author-name {
-    font-size: 15px;
-  }
-
-  .pw-close svg {
-    width: 60px;
-    height: 40px;
+    font-size: 14px;
   }
 }

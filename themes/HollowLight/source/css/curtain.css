@@ -1,6 +1,6 @@
 /* ==========================================================
-   HollowLight — Hero Curtain
-   Full-viewport curtain with typewriter + Ken Burns bg
+   LiquidGlass — Hero Curtain (Apple Style)
+   Minimalist, clean, with soft gradient
    ========================================================== */
 
 /* ---- Curtain Container ---- */
@@ -11,7 +11,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--hl-black);  /* 图片加载前 / 失败时的降级背景 */
+  background: linear-gradient(135deg, #f5f5f7 0%, #e8e8ed 100%);
 }
 
 .hl-curtain.curtain--hidden {
@@ -40,16 +40,15 @@
   object-fit: cover;
 }
 
-/* ---- Overlay: gradient fades to #000 at bottom ---- */
+/* ---- Overlay: subtle gradient ---- */
 .curtain-overlay {
   position: absolute;
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.3) 0%,
-    rgba(0, 0, 0, 0.15) 40%,
-    rgba(0, 0, 0, 0.6) 80%,
-    #000 100%
+    rgba(245, 245, 247, 0.2) 0%,
+    rgba(245, 245, 247, 0.4) 60%,
+    rgba(245, 245, 247, 0.8) 100%
   );
 }
 
@@ -63,19 +62,18 @@
 
 /* ---- Title ---- */
 .curtain-title {
-  font-size: clamp(2.4rem, 6vw, 4.8rem);
-  font-weight: 900;
-  color: #fff;
-  letter-spacing: 0.1em;
-  margin: 0 0 20px;
-  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.5);
+  font-size: clamp(2.8rem, 7vw, 5.6rem);
+  font-weight: 700;
+  color: #1d1d1f;
+  letter-spacing: -0.03em;
+  margin: 0 0 16px;
   animation: curtain-fade-up 0.9s ease 0.2s both;
 }
 
 /* ---- Typewriter ---- */
 .curtain-tw {
-  font-size: clamp(1rem, 2.5vw, 1.4rem);
-  color: var(--hl-accent);
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: #86868b;
   height: 2.2em;
   display: flex;
   align-items: center;
@@ -84,11 +82,15 @@
   animation: curtain-fade-up 0.9s ease 0.5s both;
 }
 
+.curtain-tw-text {
+  color: #86868b;
+}
+
 .curtain-tw-cursor {
   display: inline-block;
   width: 2px;
   height: 1.2em;
-  background: var(--hl-accent);
+  background: #86868b;
   vertical-align: middle;
   border-radius: 1px;
   animation: curtain-cursor-blink 0.8s steps(1) infinite;
@@ -103,38 +105,33 @@
   margin-top: 52px;
   background: none;
   border: none;
-  color: rgba(255, 255, 255, 0.65);
+  color: #86868b;
   cursor: pointer;
-  font-size: 0.78rem;
-  letter-spacing: 0.2em;
-  font-family: var(--hl-font);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
   transition: color 0.2s;
   animation: curtain-fade-up 0.9s ease 0.8s both;
 }
 
 .curtain-scroll-btn:hover {
-  color: #fff;
+  color: #1d1d1f;
 }
 
 .curtain-scroll-arrow {
   animation: curtain-arrow-bounce 1.8s ease-in-out infinite;
 }
 
-
 /* ---- Keyframes ---- */
 @keyframes curtain-zoom {
-  from {
-    transform: scale(1);
-  }
-  to {
-    transform: scale(1.06);
-  }
+  from { transform: scale(1); }
+  to   { transform: scale(1.03); }
 }
 
 @keyframes curtain-fade-up {
   from {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(20px);
   }
   to {
     opacity: 1;
@@ -143,21 +140,13 @@
 }
 
 @keyframes curtain-cursor-blink {
-  0%, 100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0;
-  }
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
 }
 
 @keyframes curtain-arrow-bounce {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(10px);
-  }
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
 }
 
 /* --- Hide header while curtain fills viewport --- */
@@ -169,5 +158,5 @@ header.header--curtain-hidden {
 
 /* --- Account for fixed header when articles follow curtain --- */
 .hl-curtain ~ main {
-  padding-top: var(--hl-header-height);
+  padding-top: var(--lg-header-height, 76px);
 }
