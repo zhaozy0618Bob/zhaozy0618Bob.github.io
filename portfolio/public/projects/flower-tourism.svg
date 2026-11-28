@@ -1,0 +1,72 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="1520" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C1918"/>
+      <stop offset=".46" stop-color="#121211"/>
+      <stop offset="1" stop-color="#0A0F0D"/>
+    </linearGradient>
+    <radialGradient id="pink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 250) rotate(128) scale(610 520)">
+      <stop stop-color="#D7A1AF" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D7A1AF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="green" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(340 780) rotate(-24) scale(520 390)">
+      <stop stop-color="#8DB69C" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#8DB69C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="route" x1="235" y1="800" x2="1350" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#86AE94"/>
+      <stop offset=".54" stop-color="#E3BCC4"/>
+      <stop offset="1" stop-color="#C7D3BE"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+    <pattern id="grid" width="78" height="78" patternUnits="userSpaceOnUse">
+      <path d="M78 0H0V78" stroke="white" stroke-opacity=".03"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#pink)"/>
+  <rect width="1600" height="1000" fill="url(#green)"/>
+  <circle cx="1180" cy="292" r="250" fill="#D7A1AF" fill-opacity=".06" filter="url(#blur)"/>
+  <g transform="translate(172 138)">
+    <text fill="white" fill-opacity=".34" font-family="SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="4">YUNNAN / FRESH-CUT FLOWER VALUE CHAIN</text>
+    <text x="0" y="97" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="70" font-weight="400" letter-spacing="-5">From flowers to destinations.</text>
+    <text x="0" y="134" fill="white" fill-opacity=".46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Kunming Jinning · Dounan market · Haiyan village · rural tourism</text>
+  </g>
+  <path d="M210 776C382 704 447 728 584 631C706 545 808 590 925 496C1024 416 1133 423 1368 287" stroke="url(#route)" stroke-width="2.5"/>
+  <path d="M210 776C382 704 447 728 584 631C706 545 808 590 925 496C1024 416 1133 423 1368 287V830H210V776Z" fill="url(#route)" fill-opacity=".06"/>
+  <g fill="#E9D4D8">
+    <circle cx="210" cy="776" r="8"/>
+    <circle cx="584" cy="631" r="7"/>
+    <circle cx="925" cy="496" r="7"/>
+    <circle cx="1368" cy="287" r="9"/>
+  </g>
+  <g fill="white" fill-opacity=".36" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2">
+    <text x="172" y="814">JINNING BASES</text>
+    <text x="548" y="668">DOUNAN MARKET</text>
+    <text x="888" y="533">HAIYAN VILLAGE</text>
+    <text x="1288" y="324">RURAL TOURISM</text>
+  </g>
+  <g opacity=".34" stroke="#E8D2D6">
+    <path d="M1240 545C1320 462 1422 506 1490 422C1545 354 1582 370 1642 322" stroke-width="1.5"/>
+    <path d="M1254 593C1351 508 1434 557 1518 467C1573 408 1611 425 1663 389" stroke-width="1"/>
+    <path d="M1232 642C1338 569 1420 599 1502 527C1554 482 1601 490 1640 458" stroke-width="1"/>
+  </g>
+  <g transform="translate(1024 610)">
+    <rect width="392" height="205" rx="28" fill="#0D0D0D" fill-opacity=".76" stroke="white" stroke-opacity=".12"/>
+    <text x="26" y="41" fill="white" fill-opacity=".36" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2">DIAGNOSTIC FRAMEWORK</text>
+    <text x="26" y="91" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="430" letter-spacing="-1">Smile curve + clusters</text>
+    <text x="26" y="122" fill="white" fill-opacity=".47" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">HECTTEAS model · industry report</text>
+    <g transform="translate(26 151)">
+      <rect width="102" height="33" rx="8" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".1"/>
+      <rect x="112" width="90" height="33" rx="8" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".1"/>
+      <rect x="212" width="126" height="33" rx="8" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".1"/>
+      <text x="15" y="22" fill="white" fill-opacity=".5" font-size="11">Source</text>
+      <text x="135" y="22" fill="white" fill-opacity=".5" font-size="11">Standards</text>
+      <text x="226" y="22" fill="white" fill-opacity=".5" font-size="11">Synergy</text>
+    </g>
+  </g>
+  <g transform="translate(210 858)" fill="white" fill-opacity=".29" font-family="SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
+    <text>FLOWER BASE</text><text x="230">MARKET</text><text x="400">HERITAGE</text><text x="600">TOURISM</text><text x="790">BRAND</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1460" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17231D"/>
+      <stop offset="0.48" stop-color="#0B1210"/>
+      <stop offset="1" stop-color="#090D0C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1180 260) rotate(131) scale(620 520)">
+      <stop stop-color="#A7D5BC" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#A7D5BC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="180" y1="720" x2="1370" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#738F81"/>
+      <stop offset=".6" stop-color="#CDEBD8"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="700" y1="340" x2="1160" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8F2DC" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#C8F2DC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" stroke="white" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <circle cx="1110" cy="306" r="210" fill="#A7D5BC" fill-opacity=".09" filter="url(#blur)"/>
+  <g opacity=".38">
+    <ellipse cx="1150" cy="478" rx="280" ry="105" stroke="white" stroke-opacity=".12"/>
+    <ellipse cx="1150" cy="478" rx="205" ry="75" stroke="white" stroke-opacity=".09"/>
+    <ellipse cx="1150" cy="478" rx="130" ry="46" stroke="white" stroke-opacity=".08"/>
+  </g>
+  <g transform="translate(183 145)">
+    <text fill="white" fill-opacity=".34" font-family="SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="4">TONGHAI / COLD-CHAIN MODEL</text>
+    <text x="0" y="97" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="74" font-weight="400" letter-spacing="-5">Demand in motion.</text>
+    <text x="0" y="134" fill="white" fill-opacity=".46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">10-year county panel · 5 expert ratings · 15 cold stores</text>
+  </g>
+  <path d="M180 755C340 691 402 735 520 630C628 534 724 598 825 493C914 401 1023 388 1100 314C1190 228 1300 232 1420 167V830H180V755Z" fill="url(#beam)"/>
+  <path d="M180 755C340 691 402 735 520 630C628 534 724 598 825 493C914 401 1023 388 1100 314C1190 228 1300 232 1420 167" stroke="url(#line)" stroke-width="2.5"/>
+  <path d="M180 755C340 691 402 735 520 630C628 534 724 598 825 493C914 401 1023 388 1100 314C1190 228 1300 232 1420 167" stroke="white" stroke-opacity=".16" stroke-width="16" filter="url(#soft)"/>
+  <g fill="#DDF7E7">
+    <circle cx="520" cy="630" r="5"/>
+    <circle cx="825" cy="493" r="5"/>
+    <circle cx="1100" cy="314" r="6"/>
+    <circle cx="1420" cy="167" r="5"/>
+  </g>
+  <g stroke="white" stroke-opacity=".16">
+    <path d="M520 630V800"/><path d="M825 493V800"/><path d="M1100 314V800"/><path d="M1420 167V800"/>
+  </g>
+  <g transform="translate(1074 418)">
+    <rect width="280" height="190" rx="28" fill="#09100D" fill-opacity=".72" stroke="white" stroke-opacity=".14"/>
+    <text x="26" y="42" fill="white" fill-opacity=".36" font-family="SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">FORECAST WINDOW</text>
+    <text x="26" y="107" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="450" letter-spacing="-3">2026—2028</text>
+    <text x="26" y="145" fill="white" fill-opacity=".5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14">EViews demand model</text>
+    <path d="M210 66H250V106" stroke="#BBE1CC" stroke-width="2"/>
+  </g>
+  <g transform="translate(183 838)" fill="white" fill-opacity=".34" font-family="SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
+    <text>01 / FIELD DATA</text>
+    <text x="296">02 / STORAGE CAPACITY</text>
+    <text x="660">03 / SEASONAL INDEX</text>
+    <text x="1030">04 / DECISION MODEL</text>
+  </g>
+</svg>

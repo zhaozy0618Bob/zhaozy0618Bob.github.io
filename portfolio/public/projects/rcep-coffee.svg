@@ -1,0 +1,77 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="30" x2="1460" y2="990" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#221B17"/>
+      <stop offset=".46" stop-color="#131210"/>
+      <stop offset="1" stop-color="#0A1011"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1170 310) rotate(128) scale(550 500)">
+      <stop stop-color="#D8AF83" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D8AF83" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(370 770) rotate(-25) scale(520 400)">
+      <stop stop-color="#729580" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#729580" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="310" y1="720" x2="1320" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7FA28E"/>
+      <stop offset=".48" stop-color="#ECD2B4"/>
+      <stop offset="1" stop-color="#B9D5C4"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" stroke="white" stroke-opacity=".03"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#warm)"/>
+  <rect width="1600" height="1000" fill="url(#cool)"/>
+  <circle cx="1180" cy="297" r="220" fill="#DAB58B" fill-opacity=".08" filter="url(#blur)"/>
+  <g transform="translate(170 138)">
+    <text fill="white" fill-opacity=".34" font-family="SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="4">RCEP / YUNNAN COFFEE VALUE CHAIN</text>
+    <text x="0" y="97" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="74" font-weight="400" letter-spacing="-5">From origin to value.</text>
+    <text x="0" y="134" fill="white" fill-opacity=".46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Trade routes · standards · regional branding · green production</text>
+  </g>
+  <g opacity=".5">
+    <path d="M170 680C300 500 491 606 618 480C747 352 879 444 1001 336C1123 228 1230 319 1430 204" stroke="url(#arc)" stroke-width="2" stroke-dasharray="5 12"/>
+    <path d="M170 740C311 590 489 703 641 574C781 455 907 532 1042 425C1164 328 1290 408 1430 307" stroke="url(#arc)" stroke-width="1.4"/>
+    <path d="M170 804C300 700 501 771 650 685C786 607 929 677 1072 580C1191 500 1307 546 1430 477" stroke="url(#arc)" stroke-width="1.4"/>
+  </g>
+  <g>
+    <circle cx="170" cy="680" r="9" fill="#A9CEB9"/>
+    <circle cx="618" cy="480" r="7" fill="#E5C49F"/>
+    <circle cx="1001" cy="336" r="7" fill="#DED1B7"/>
+    <circle cx="1430" cy="204" r="9" fill="#B7D5C4"/>
+    <circle cx="641" cy="574" r="5" fill="#A9CEB9"/>
+    <circle cx="1042" cy="425" r="5" fill="#E5C49F"/>
+    <circle cx="1430" cy="307" r="5" fill="#B7D5C4"/>
+  </g>
+  <g fill="white" fill-opacity=".4" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2">
+    <text x="130" y="721">YUNNAN</text>
+    <text x="572" y="461">ASEAN</text>
+    <text x="965" y="316">OCEANIA</text>
+    <text x="1364" y="180">GLOBAL MARKET</text>
+  </g>
+  <g transform="translate(1015 500)">
+    <rect width="360" height="238" rx="30" fill="#100E0D" fill-opacity=".67" stroke="white" stroke-opacity=".12"/>
+    <text x="28" y="47" fill="white" fill-opacity=".36" font-family="SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">VALUE-LED UPGRADE</text>
+    <text x="28" y="116" fill="#E5CFB2" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="46" font-weight="430" letter-spacing="-3">RCEP + Origin</text>
+    <g transform="translate(28 150)">
+      <rect width="87" height="44" rx="10" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".11"/>
+      <rect x="99" width="87" height="44" rx="10" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".11"/>
+      <rect x="198" width="106" height="44" rx="10" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".11"/>
+      <text x="16" y="27" fill="white" fill-opacity=".52" font-size="11">Chain</text>
+      <text x="115" y="27" fill="white" fill-opacity=".52" font-size="11">Brand</text>
+      <text x="216" y="27" fill="white" fill-opacity=".52" font-size="11">Green</text>
+    </g>
+  </g>
+  <g transform="translate(170 876)" fill="white" fill-opacity=".3" font-family="SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
+    <text>AGRICULTURE</text>
+    <text x="240">MANUFACTURE</text>
+    <text x="507">EXPORT</text>
+    <text x="670">BRAND</text>
+    <text x="815">CONSUMER</text>
+  </g>
+  <path d="M170 848H1430" stroke="white" stroke-opacity=".1"/>
+</svg>

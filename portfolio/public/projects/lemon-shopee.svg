@@ -1,0 +1,76 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="20" x2="1510" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D1B13"/>
+      <stop offset=".5" stop-color="#12130E"/>
+      <stop offset="1" stop-color="#09100E"/>
+    </linearGradient>
+    <radialGradient id="yellow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1170 320) rotate(132) scale(610 500)">
+      <stop stop-color="#E7D37E" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#E7D37E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="930" y1="430" x2="1395" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23352B"/>
+      <stop offset="1" stop-color="#151A16"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+    <pattern id="grid" width="76" height="76" patternUnits="userSpaceOnUse">
+      <path d="M76 0H0V76" stroke="white" stroke-opacity=".03"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#yellow)"/>
+  <circle cx="1150" cy="322" r="280" fill="#E7D37E" fill-opacity=".065" filter="url(#blur)"/>
+  <g transform="translate(170 138)">
+    <text fill="white" fill-opacity=".34" font-family="SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="4">YUNNAN / THAILAND CROSS-BORDER SIMULATION</text>
+    <text x="0" y="97" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="70" font-weight="400" letter-spacing="-5">From origin to market.</text>
+    <text x="0" y="134" fill="white" fill-opacity=".46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Freeze-dried lemon · Shopee Thailand · OBS live commerce · trilingual delivery</text>
+  </g>
+  <g opacity=".4">
+    <path d="M180 746C423 672 540 725 744 596C940 472 1060 550 1260 421C1360 358 1441 361 1510 314" stroke="#D6DEAD" stroke-width="1.8"/>
+    <path d="M180 798C430 738 575 773 790 657C985 551 1110 606 1310 493C1400 442 1470 445 1510 414" stroke="#8FAE9B" stroke-width="1"/>
+  </g>
+  <g transform="translate(196 240) rotate(-8)">
+    <circle cx="80" cy="80" r="74" fill="#D8D777" fill-opacity=".74"/>
+    <circle cx="80" cy="80" r="51" fill="#EEE9A3" fill-opacity=".55"/>
+    <path d="M80 6C93 30 93 54 80 75C67 54 67 30 80 6Z" fill="#7DA38C" fill-opacity=".8"/>
+    <path d="M154 80C130 93 106 93 85 80C106 67 130 67 154 80Z" fill="#7DA38C" fill-opacity=".45"/>
+  </g>
+  <g transform="translate(354 242)">
+    <rect width="422" height="208" rx="28" fill="#0D100C" fill-opacity=".65" stroke="white" stroke-opacity=".1"/>
+    <text x="25" y="38" fill="white" fill-opacity=".34" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="2">MARKET ENTRY LOGIC</text>
+    <text x="25" y="83" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="430">Beverage market</text>
+    <text x="25" y="115" fill="white" fill-opacity=".46" font-size="14">Consumer demand · competitors · audience</text>
+    <path d="M25 148H395" stroke="white" stroke-opacity=".1"/>
+    <text x="25" y="180" fill="#DDE4B6" font-family="SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.5">RCEP + FREEZE-DRYING COST ADVANTAGE</text>
+  </g>
+  <g transform="translate(1052 520)">
+    <rect width="378" height="302" rx="32" fill="url(#card)" stroke="white" stroke-opacity=".13"/>
+    <rect x="24" y="24" width="160" height="154" rx="20" fill="#E5D98C" fill-opacity=".9"/>
+    <circle cx="104" cy="101" r="43" fill="#B5C46B" fill-opacity=".8"/>
+    <circle cx="104" cy="101" r="28" fill="#F1ECA8" fill-opacity=".75"/>
+    <text x="207" y="52" fill="white" fill-opacity=".36" font-family="SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.5">SHOPEE THAILAND</text>
+    <text x="207" y="92" fill="white" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="470">Lemon slices</text>
+    <text x="207" y="120" fill="white" fill-opacity=".45" font-size="12">Product detail &amp; poster</text>
+    <rect x="207" y="143" width="77" height="35" rx="9" fill="white" fill-opacity=".07"/>
+    <text x="220" y="166" fill="white" fill-opacity=".57" font-size="10">TH · CN · EN</text>
+    <path d="M24 206H354" stroke="white" stroke-opacity=".1"/>
+    <g transform="translate(24 231)">
+      <rect width="98" height="42" rx="10" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".1"/>
+      <rect x="108" width="98" height="42" rx="10" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".1"/>
+      <rect x="216" width="114" height="42" rx="10" fill="white" fill-opacity=".055" stroke="white" stroke-opacity=".1"/>
+      <text x="17" y="26" fill="white" fill-opacity=".52" font-size="11">OBS live</text>
+      <text x="124" y="26" fill="white" fill-opacity=".52" font-size="11">CapCut</text>
+      <text x="231" y="26" fill="white" fill-opacity=".52" font-size="11">Product visual</text>
+    </g>
+  </g>
+  <g fill="white" fill-opacity=".28" font-family="SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">
+    <text x="180" y="872">YUNNAN ORIGIN</text>
+    <text x="465" y="872">PRODUCT SELECTION</text>
+    <text x="775" y="872">THAI MARKET</text>
+    <text x="1022" y="872">SHOPEE STORE</text>
+    <text x="1290" y="872">TRILINGUAL OUTPUT</text>
+  </g>
+  <path d="M180 842H1420" stroke="white" stroke-opacity=".1"/>
+</svg>
