@@ -1,0 +1,67 @@
+zh:
+  locale: zh-Hans
+  contentDir: content/zh
+  title: 赵喆彦的个人网站
+  weight: 1
+  params:
+    description: 赵喆彦的个人网站，记录学习、项目、论文、课程、资源与摄影。
+  menu:
+    main:
+      - name: 首页
+        url: /
+        weight: 10
+      - name: 关于
+        url: /about/
+        weight: 20
+      - name: 项目
+        url: /projects/
+        weight: 30
+      - name: 论文
+        url: /papers/
+        weight: 40
+      - name: 笔记
+        url: /notes/
+        weight: 50
+      - name: 课程
+        url: /courses/
+        weight: 60
+      - name: 资源
+        url: /resources/
+        weight: 70
+      - name: 摄影
+        url: /photography/
+        weight: 80
+
+en:
+  locale: en-us
+  contentDir: content/en
+  title: Zheyan Zhao
+  weight: 2
+  params:
+    description: Personal website by Zheyan Zhao, sharing learning notes, projects, papers, courses, resources, and photography.
+  menu:
+    main:
+      - name: Home
+        url: /
+        weight: 10
+      - name: About
+        url: /about/
+        weight: 20
+      - name: Projects
+        url: /projects/
+        weight: 30
+      - name: Papers
+        url: /papers/
+        weight: 40
+      - name: Notes
+        url: /notes/
+        weight: 50
+      - name: Courses
+        url: /courses/
+        weight: 60
+      - name: Resources
+        url: /resources/
+        weight: 70
+      - name: Photography
+        url: /photography/
+        weight: 80

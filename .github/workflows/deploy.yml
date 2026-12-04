@@ -1,4 +1,4 @@
-name: Deploy React Blog to GitHub Pages
+name: Deploy Hugo Site to GitHub Pages
 
 on:
   push:
@@ -22,20 +22,31 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.14.0
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: portfolio/package-lock.json
+          cache: pnpm
+          cache-dependency-path: hugo-site/pnpm-lock.yaml
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: 0.171.0
+          extended: true
 
       - name: Install dependencies
-        working-directory: portfolio
-        run: npm ci
+        working-directory: hugo-site
+        run: pnpm install --frozen-lockfile
 
       - name: Build site
-        working-directory: portfolio
-        run: npm run build
+        working-directory: hugo-site
+        run: pnpm run build
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -43,7 +54,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: portfolio/dist
+          path: hugo-site/public
 
   deploy:
     needs: build

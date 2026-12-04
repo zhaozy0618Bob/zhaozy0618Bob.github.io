@@ -1,0 +1,3 @@
+# Navigation is defined per language in languages.yaml so every link can be
+# rendered with the correct / or /en/ prefix.
+main: []

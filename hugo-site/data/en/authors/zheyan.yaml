@@ -1,0 +1,48 @@
+schema: hugoblox/author/v1
+slug: zheyan
+is_owner: true
+name:
+  display: Zheyan Zhao
+  given: Zheyan
+  family: Zhao
+  alternate: 赵喆彦
+  pronunciation: ""
+  pronouns: ""
+postnominals: []
+status:
+  icon: ""
+role: Undergraduate in Agricultural & Forestry Economics
+bio: |
+  I am a final-year student in Agricultural and Forestry Economics at Yunnan
+  Agricultural University's International College. My current interests sit at
+  the intersection of supply chains, agricultural value chains, cold-chain
+  demand forecasting, and regional trade.
+
+  I have applied to the MSc Operations and Supply Chain Management programme at
+  Xi'an Jiaotong-Liverpool University. This website is where I document
+  projects, learning notes, course materials, papers, and photography.
+affiliations:
+  - name: International College, Yunnan Agricultural University
+interests:
+  - Operations & Supply Chain Management
+  - Cold-chain Demand Forecasting
+  - Cross-border E-commerce & RCEP
+  - Agricultural Value Chains
+education:
+  - degree: BSc Agricultural and Forestry Economics
+    institution: Yunnan Agricultural University, International College
+    start: 2023-09-01
+    end: 2027-06-30
+skills:
+  - name: Methods & Tools
+    items:
+      - label: Python
+        level: 4
+      - label: EViews
+        level: 4
+      - label: Excel
+        level: 5
+      - label: Stata
+        level: 3
+languages: []
+awards: []

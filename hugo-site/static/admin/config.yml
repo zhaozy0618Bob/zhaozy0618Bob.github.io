@@ -1,0 +1,250 @@
+backend:
+  name: github
+  repo: zhaozy0618Bob/zhaozy0618Bob.github.io
+  branch: main
+  root_dir: hugo-site
+
+local_backend: true
+
+i18n:
+  structure: multiple_folders
+  locales: [zh, en]
+  default_locale: zh
+
+media_folder: static/uploads
+public_folder: /uploads
+
+collections:
+  - name: pages
+    label: 页面文案
+    i18n: true
+    files:
+      - name: home
+        label: 首页
+        i18n: true
+        file: content/{{locale}}/_index.md
+        fields: &page_fields
+          - { name: title, label: 页面标题, widget: string, required: true, i18n: true }
+          - { name: summary, label: 页面摘要, widget: text, required: true, i18n: true }
+          - { name: date, label: 更新日期, widget: datetime, date_format: YYYY-MM-DD, time_format: false, required: true, i18n: duplicate }
+          - { name: type, label: 页面类型, widget: hidden, default: landing, i18n: duplicate }
+          - { name: translationKey, label: 双语配对标识, widget: string, required: true, i18n: duplicate, hint: "中英文两页必须相同，例如 home 或 about。" }
+          - name: sections
+            label: 页面内容
+            widget: list
+            typeKey: block
+            i18n: true
+            types:
+              - name: resume-biography-3
+                label: 个人介绍
+                widget: object
+                fields:
+                  - { name: block, label: 区块类型, widget: hidden, default: resume-biography-3 }
+                  - name: content
+                    label: 内容
+                    widget: object
+                    fields:
+                      - { name: username, label: 作者标识, widget: string, required: false }
+                      - { name: text, label: 补充文字, widget: text, required: false }
+                      - name: button
+                        label: 按钮
+                        widget: object
+                        required: false
+                        fields:
+                          - { name: text, label: 按钮文字, widget: string, required: false }
+                          - { name: url, label: 按钮链接, widget: string, required: false }
+                      - name: headings
+                        label: 小标题
+                        widget: object
+                        required: false
+                        fields:
+                          - { name: about, label: 关于, widget: string, required: false }
+                          - { name: education, label: 教育, widget: string, required: false }
+                          - { name: interests, label: 关注, widget: string, required: false }
+                  - name: design
+                    label: 样式
+                    widget: object
+                    required: false
+                    fields:
+                      - name: background
+                        label: 背景
+                        widget: object
+                        required: false
+                        fields:
+                          - name: gradient_mesh
+                            label: 渐变网格
+                            widget: object
+                            required: false
+                            fields:
+                              - { name: enable, label: 启用, widget: boolean, required: false }
+                      - name: name
+                        label: 姓名样式
+                        widget: object
+                        required: false
+                        fields:
+                          - { name: size, label: 尺寸, widget: string, required: false }
+              - name: markdown
+                label: 文字区块
+                widget: object
+                fields:
+                  - { name: block, label: 区块类型, widget: hidden, default: markdown }
+                  - name: content
+                    label: 内容
+                    widget: object
+                    fields:
+                      - { name: title, label: 标题, widget: string, required: true }
+                      - { name: text, label: 正文, widget: markdown, required: true }
+                  - name: design
+                    label: 样式
+                    widget: object
+                    fields:
+                      - { name: columns, label: 栏数, widget: string, required: false, default: "1" }
+              - name: collection
+                label: 内容列表
+                widget: object
+                fields:
+                  - { name: block, label: 区块类型, widget: hidden, default: collection }
+                  - name: content
+                    label: 内容
+                    widget: object
+                    fields:
+                      - { name: title, label: 标题, widget: string, required: true }
+                      - { name: text, label: 说明, widget: text, required: false }
+                      - { name: count, label: 显示数量, widget: number, required: false, value_type: int, min: 0 }
+                      - name: filters
+                        label: 筛选
+                        widget: object
+                        required: false
+                        fields:
+                          - { name: folders, label: 内容目录, widget: list, required: false, field: { name: folder, label: 目录, widget: string } }
+                          - { name: featured_only, label: 仅显示精选, widget: boolean, required: false }
+                  - name: design
+                    label: 样式
+                    widget: object
+                    fields:
+                      - { name: view, label: 视图, widget: string, required: false }
+                      - { name: fill_image, label: 填充图片, widget: boolean, required: false }
+                      - { name: columns, label: 栏数, widget: number, required: false, value_type: int }
+                      - { name: show_date, label: 显示日期, widget: boolean, required: false }
+                      - { name: show_read_time, label: 显示阅读时间, widget: boolean, required: false }
+                      - { name: show_read_more, label: 显示更多链接, widget: boolean, required: false }
+
+      - name: about
+        label: 关于
+        i18n: true
+        file: content/{{locale}}/about/_index.md
+        fields: *page_fields
+
+      - name: projects_page
+        label: 项目栏目页
+        i18n: true
+        file: content/{{locale}}/projects/_index.md
+        fields: *page_fields
+
+      - name: papers_page
+        label: 论文栏目页
+        i18n: true
+        file: content/{{locale}}/papers/_index.md
+        fields: *page_fields
+
+      - name: notes_page
+        label: 笔记栏目页
+        i18n: true
+        file: content/{{locale}}/notes/_index.md
+        fields: *page_fields
+
+      - name: courses_page
+        label: 课程栏目页
+        i18n: true
+        file: content/{{locale}}/courses/_index.md
+        fields: *page_fields
+
+      - name: resources_page
+        label: 资源栏目页
+        i18n: true
+        file: content/{{locale}}/resources/_index.md
+        fields: *page_fields
+
+      - name: photography_page
+        label: 摄影栏目页
+        i18n: true
+        file: content/{{locale}}/photography/_index.md
+        fields: *page_fields
+
+  - name: projects
+    label: 项目
+    label_singular: 项目
+    folder: content/{{locale}}/projects
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    i18n: true
+    create: true
+    delete: true
+    identifier_field: title
+    summary: "{{title}}"
+    fields: &entry_fields
+      - { name: title, label: 标题, widget: string, required: true, i18n: true }
+      - { name: summary, label: 摘要, widget: text, required: true, i18n: true }
+      - { name: date, label: 日期, widget: datetime, date_format: YYYY-MM-DD, time_format: false, required: true, i18n: duplicate }
+      - { name: translationKey, label: 双语配对标识, widget: string, required: true, i18n: duplicate, hint: 中英文两个条目必须使用同一个标识。 }
+      - { name: featured, label: 首页精选, widget: boolean, required: false, default: false, i18n: duplicate }
+      - { name: authors, label: 作者, widget: list, required: false, default: [zheyan], i18n: duplicate, field: { name: author, label: 作者标识, widget: string } }
+      - { name: tags, label: 标签, widget: list, required: false, i18n: true, field: { name: tag, label: 标签, widget: string } }
+      - { name: body, label: 正文, widget: markdown, required: false, i18n: true }
+
+  - name: notes
+    label: 笔记
+    label_singular: 笔记
+    folder: content/{{locale}}/notes
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    i18n: true
+    create: true
+    delete: true
+    identifier_field: title
+    summary: "{{title}}"
+    fields: *entry_fields
+
+  - name: courses
+    label: 课程
+    label_singular: 课程
+    folder: content/{{locale}}/courses
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    i18n: true
+    create: true
+    delete: true
+    identifier_field: title
+    summary: "{{title}}"
+    fields: *entry_fields
+
+  - name: papers
+    label: 论文
+    label_singular: 论文
+    folder: content/{{locale}}/papers
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    i18n: true
+    create: true
+    delete: true
+    identifier_field: title
+    summary: "{{title}}"
+    fields: *entry_fields
+
+  - name: photography
+    label: 摄影
+    label_singular: 摄影
+    folder: content/{{locale}}/photography
+    path: "{{slug}}/index"
+    media_folder: ""
+    public_folder: ""
+    i18n: true
+    create: true
+    delete: true
+    identifier_field: title
+    summary: "{{title}}"
+    fields: *entry_fields

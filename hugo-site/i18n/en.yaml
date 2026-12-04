@@ -1,0 +1,13 @@
+site_search_placeholder: Search the site...
+site_search_all_results: All results
+site_search_quick_actions: Quick actions
+site_search_trending: Trending searches
+site_search_searching: Searching...
+site_search_finding: 'Finding results for "{query}"'
+site_search_no_results: No results found
+site_search_no_results_for: 'No results for "{query}"'
+site_search_clear: Clear search
+site_search_navigate: Navigate
+site_search_select: Select
+site_search_filter_count: '{count} filters'
+site_search_untitled: Untitled

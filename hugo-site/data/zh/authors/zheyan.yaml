@@ -1,0 +1,46 @@
+schema: hugoblox/author/v1
+slug: zheyan
+is_owner: true
+name:
+  display: 赵喆彦
+  given: 喆彦
+  family: 赵
+  alternate: Zheyan Zhao
+  pronunciation: Zhé Yàn
+  pronouns: ""
+postnominals: []
+status:
+  icon: ""
+role: 农林经济管理本科生 · 供应链与运营方向
+bio: |
+  我是云南农业大学国际学院农林经济管理专业（中外合作办学）大四学生，
+  目前在供应链、农产品产业链与区域经贸方向持续学习。已申请西交利物浦大学
+  国际商学院运营与供应链管理理学硕士项目。
+
+  这个网站用来整理项目、论文、学习笔记、课程资源与摄影。我希望它既是一份
+  可持续更新的个人档案，也是一处能分享过程和知识的地方。
+affiliations:
+  - name: 云南农业大学国际学院
+interests:
+  - 供应链与运营管理
+  - 冷链需求预测
+  - 跨境电商与 RCEP
+  - 农林经济与农产品产业链
+education:
+  - degree: 农林经济管理 · 本科
+    institution: 云南农业大学国际学院（中新合作办学）
+    start: 2023-09-01
+    end: 2027-06-30
+skills:
+  - name: 研究方法与工具
+    items:
+      - label: Python
+        level: 4
+      - label: EViews
+        level: 4
+      - label: Excel
+        level: 5
+      - label: Stata
+        level: 3
+languages: []
+awards: []

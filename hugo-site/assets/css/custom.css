@@ -1,0 +1,364 @@
+/* Apple-inspired visual layer for the HugoBlox Academic CV foundation. */
+
+:root {
+  --apple-blue: #0071e3;
+  --apple-blue-hover: #0077ed;
+  --apple-ink: #1d1d1f;
+  --apple-muted: #6e6e73;
+  --apple-bg: #f5f5f7;
+  --apple-surface: #ffffff;
+  --apple-border: rgba(0, 0, 0, 0.08);
+  --apple-shadow: 0 24px 70px rgba(0, 0, 0, 0.08);
+  --hb-radius: 1.25rem;
+  --hb-spacing-section: clamp(5rem, 9vw, 8rem);
+  --hb-font-heading: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  --hb-font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  --hb-font-nav: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  --hb-font-code: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --hb-font-weight-heading: 650;
+  --hb-font-weight-body: 400;
+  --hb-font-weight-body-bold: 600;
+  --hb-font-leading-heading: 1.08;
+  --hb-font-leading-body: 1.7;
+  --hb-font-tracking-heading: -0.035em;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--apple-bg);
+  color: var(--apple-ink);
+  font-family: var(--hb-font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.page-header {
+  background: rgba(250, 250, 252, 0.74);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+}
+
+#site-header.header {
+  background: transparent;
+}
+
+.navbar {
+  width: min(100%, 1280px);
+  min-height: 54px;
+  margin-inline: auto;
+}
+
+.navbar-brand {
+  color: var(--apple-ink);
+  font-size: 1.02rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.navbar-brand:hover {
+  color: var(--apple-blue);
+}
+
+.navbar-nav {
+  gap: 0.1rem;
+}
+
+.nav-link {
+  border-radius: 999px;
+  color: rgba(29, 29, 31, 0.78);
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  padding: 0.52rem 0.68rem;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(0, 0, 0, 0.055);
+  color: var(--apple-ink);
+}
+
+.hbb-section {
+  padding-block: var(--hb-spacing-section);
+}
+
+#section-resume-biography-3 {
+  min-height: min(820px, calc(100vh - 54px));
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(0, 113, 227, 0.13), transparent 32rem),
+    radial-gradient(circle at 84% 18%, rgba(94, 92, 230, 0.12), transparent 30rem),
+    #fbfbfd;
+}
+
+#section-resume-biography-3 .resume-biography {
+  width: 100%;
+  padding-block: clamp(5rem, 10vw, 9rem);
+}
+
+#section-resume-biography-3 .grid {
+  align-items: center;
+}
+
+#section-resume-biography-3 h1 {
+  color: var(--apple-ink);
+  font-size: clamp(3.2rem, 7vw, 6.8rem);
+  font-weight: 700;
+  letter-spacing: -0.065em;
+  line-height: 0.96;
+}
+
+#section-resume-biography-3 [class*="text-primary-"] {
+  color: var(--apple-muted);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  font-weight: 500;
+}
+
+#section-resume-biography-3 .bio-text,
+#section-resume-biography-3 .prose {
+  color: #424245;
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.75;
+}
+
+#section-resume-biography-3 a[href*="projects"] {
+  border-radius: 999px;
+  background: var(--apple-blue);
+  box-shadow: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.85rem 1.4rem;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+#section-resume-biography-3 a[href*="projects"]:hover {
+  background: var(--apple-blue-hover);
+  transform: translateY(-1px);
+}
+
+#section-markdown,
+#section-content-collection {
+  background: #ffffff;
+}
+
+#section-markdown .prose,
+#section-resume-biography-3 ~ #section-markdown .prose {
+  color: #424245;
+  font-size: clamp(1.05rem, 1.8vw, 1.22rem);
+  line-height: 1.75;
+}
+
+.hbb-section h1,
+.hbb-section h2,
+.hbb-section h3 {
+  color: var(--apple-ink);
+  letter-spacing: -0.035em;
+}
+
+.hbb-section > .flex:first-child > .text-3xl,
+.hbb-section > .flex:first-child > div:first-child {
+  color: var(--apple-ink);
+  font-size: clamp(2.35rem, 5vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.03;
+  text-align: center;
+}
+
+.hbb-section > .flex:first-child p {
+  color: var(--apple-muted);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.prose {
+  color: #424245;
+}
+
+.prose a {
+  color: var(--apple-blue);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.prose a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.hbb-section [role="article"] {
+  border: 1px solid var(--apple-border);
+  border-radius: 1.75rem;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--apple-shadow);
+  overflow: hidden;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.hbb-section [role="article"]:hover {
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+}
+
+.hbb-section [role="article"] .p-8 {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.hbb-section [role="article"] h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 650;
+  line-height: 1.18;
+}
+
+.hbb-section [role="article"] h3 a {
+  color: var(--apple-ink);
+  text-decoration: none;
+}
+
+.hbb-section [role="article"] p {
+  color: var(--apple-muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+#main-content > article,
+#main-content > section,
+#main-content > .container {
+  max-width: none;
+}
+
+#main-content .container {
+  max-width: 1180px;
+}
+
+#main-content .prose {
+  max-width: 760px;
+}
+
+.footer,
+#site-footer {
+  border-top: 1px solid var(--apple-border);
+  background: #f5f5f7;
+  color: var(--apple-muted);
+}
+
+.dark body {
+  background: #000000;
+  color: #f5f5f7;
+}
+
+.dark .page-header {
+  background: rgba(22, 22, 23, 0.76);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark .navbar-brand,
+.dark .nav-link,
+.dark .hbb-section h1,
+.dark .hbb-section h2,
+.dark .hbb-section h3,
+.dark .hbb-section [role="article"] h3 a {
+  color: #f5f5f7;
+}
+
+.dark .nav-link:hover,
+.dark .nav-link.active {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dark #section-resume-biography-3 {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(0, 113, 227, 0.2), transparent 32rem),
+    radial-gradient(circle at 84% 18%, rgba(94, 92, 230, 0.16), transparent 30rem),
+    #101012;
+}
+
+.dark #section-resume-biography-3 h1,
+.dark #section-resume-biography-3 .bio-text,
+.dark #section-resume-biography-3 .prose,
+.dark #section-markdown .prose,
+.dark .prose {
+  color: #f5f5f7;
+}
+
+.dark #section-resume-biography-3 [class*="text-primary-"],
+.dark .hbb-section > .flex:first-child p,
+.dark .hbb-section [role="article"] p {
+  color: #a1a1a6;
+}
+
+.dark #section-markdown,
+.dark #section-content-collection {
+  background: #161617;
+}
+
+.dark .hbb-section [role="article"] {
+  background: rgba(29, 29, 31, 0.94);
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.3);
+}
+
+.dark .footer,
+.dark #site-footer {
+  background: #101012;
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 1023px) {
+  .navbar-nav {
+    background: rgba(250, 250, 252, 0.98);
+    border-bottom: 1px solid var(--apple-border);
+  }
+
+  .dark .navbar-nav {
+    background: rgba(22, 22, 23, 0.98);
+  }
+
+  .nav-link {
+    display: block;
+    margin-block: 0.15rem;
+  }
+
+  #section-resume-biography-3 .resume-biography {
+    padding-block: 5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --hb-spacing-section: 4.75rem;
+  }
+
+  #section-resume-biography-3 {
+    min-height: auto;
+  }
+
+  #section-resume-biography-3 h1 {
+    font-size: clamp(3rem, 17vw, 5.2rem);
+  }
+
+  .hbb-section > .flex:first-child > .text-3xl,
+  .hbb-section > .flex:first-child > div:first-child {
+    font-size: clamp(2.2rem, 11vw, 3.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

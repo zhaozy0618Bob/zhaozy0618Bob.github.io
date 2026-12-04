@@ -1,0 +1,13 @@
+site_search_placeholder: 搜索网站内容...
+site_search_all_results: 全部结果
+site_search_quick_actions: 快捷入口
+site_search_trending: 热门搜索
+site_search_searching: 正在搜索...
+site_search_finding: '正在查找“{query}”'
+site_search_no_results: 没有找到结果
+site_search_no_results_for: '没有找到与“{query}”相关的内容'
+site_search_clear: 清空搜索
+site_search_navigate: 导航
+site_search_select: 选择
+site_search_filter_count: '{count} 个筛选条件'
+site_search_untitled: 未命名
