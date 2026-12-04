@@ -22,17 +22,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          version: 10.14.0
-
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: pnpm
-          cache-dependency-path: hugo-site/pnpm-lock.yaml
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
@@ -42,11 +35,11 @@ jobs:
 
       - name: Install dependencies
         working-directory: hugo-site
-        run: pnpm install --frozen-lockfile
+        run: npm install --no-package-lock --no-audit --no-fund
 
       - name: Build site
         working-directory: hugo-site
-        run: PATH="$PWD/node_modules/.bin:$PATH" pnpm run build
+        run: npm run build
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
