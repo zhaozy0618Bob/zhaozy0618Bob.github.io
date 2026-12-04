@@ -46,7 +46,7 @@ jobs:
 
       - name: Build site
         working-directory: hugo-site
-        run: pnpm run build
+        run: PATH="$PWD/node_modules/.bin:$PATH" pnpm run build
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
